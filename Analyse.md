@@ -10,4 +10,8 @@ bron: [https://www.lucidchart.com/blog/nl/technologiestack-voor-software-archite
 
 In eigen woorden uitgelegd is een tech stack de gehele technologie die nodig is om een website te draaien. Zoals het plaatje wat hierboven te zien is zie je 3 componenten in een tech stack. De 'client', 'middleware' en 'server'. De client daarop wordt alle code gedraaid met de bijbehorende library. Op de middleware komt alle data vanaf waarvan de API en/of headless cms. Als laatst heb je de server dat de framework kan voorstellen of de database.
 
-#
+# Het doel van de opdracht
+Kies een framework met een headless cms die je nog niet eerder hebt gebruikt om de website van je opdrachtgever te realiseren. Jouw framework en cms mogen niet overeen komen met een ander in jouw team van de opdrachtgever.
+
+## Hoe ga je een tech stack kiezen?
+Ik ga een tech stack kiezen doormiddel van [jamstack](https://jamstack.org/generators/).
